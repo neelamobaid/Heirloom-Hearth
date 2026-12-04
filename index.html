@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Heirloom &amp; Hearth | Smart Home &amp; Interior Design Hub</title>
+  <meta name="description" content="Collected, colourful interiors, vintage-inspired furniture and thoughtful smart home products.">
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<!--  NAVBAR  -->
+<nav class="navbar navbar-expand-lg sticky-top hh-nav">
+  <div class="container">
+    <a class="navbar-brand" href="#home">Heirloom <span>&amp;</span> Hearth</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#rooms" role="button" data-bs-toggle="dropdown" aria-expanded="false">Rooms</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#rooms">Living Room</a></li>
+            <li><a class="dropdown-item" href="#rooms">Bedroom</a></li>
+            <li><a class="dropdown-item" href="#rooms">Kitchen</a></li>
+            <li><a class="dropdown-item" href="#rooms">Home Office</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#furniture" role="button" data-bs-toggle="dropdown" aria-expanded="false">Furniture</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#furniture">Seating</a></li>
+            <li><a class="dropdown-item" href="#furniture">Tables &amp; Storage</a></li>
+            <li><a class="dropdown-item" href="#furniture">Lighting &amp; Decor</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#smart-home" role="button" data-bs-toggle="dropdown" aria-expanded="false">Smart Home</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#smart-home">Smart Lighting</a></li>
+            <li><a class="dropdown-item" href="#smart-home">Smart Security</a></li>
+            <li><a class="dropdown-item" href="#smart-home">Smart Speakers</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#design-ideas" role="button" data-bs-toggle="dropdown" aria-expanded="false">Design Ideas</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#design-ideas">Gallery</a></li>
+            <li><a class="dropdown-item" href="#design-ideas">Colour &amp; Pattern</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!--  CAROUSEL  -->
+<header id="home">
+  <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="6000">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <img src="images/hero/hero-living.jpg" class="d-block w-100" alt="Cosy living room with a floral sofa and antique wooden furniture">
+        <div class="carousel-caption">
+          <p class="eyebrow">Modern Home Designs</p>
+          <h1>Spaces with a Story</h1>
+          <p class="d-none d-md-block">Rooms that feel collected over years: patterned sofas, warm wood and soft natural light.</p>
+          <a href="#rooms" class="btn btn-hh">Explore the Rooms</a>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="images/hero/hero-furniture.jpg" class="d-block w-100" alt="Vintage wooden armchair and brass lamp">
+        <div class="carousel-caption">
+          <p class="eyebrow">Latest Furniture</p>
+          <h2 class="display-title">Pieces with Character</h2>
+          <p class="d-none d-md-block">Curved chairs, carved side tables and brass lamps chosen to be loved for decades.</p>
+          <a href="#furniture" class="btn btn-hh">Shop Furniture</a>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="images/hero/hero-smart.jpg" class="d-block w-100" alt="Traditional sitting room with warm smart lighting">
+        <div class="carousel-caption">
+          <p class="eyebrow">Smart Home Technology</p>
+          <h2 class="display-title">Quietly Clever Living</h2>
+          <p class="d-none d-md-block">Smart bulbs, locks and cameras that disappear into a warm, traditional home.</p>
+          <a href="#smart-home" class="btn btn-hh">Discover Smart Home</a>
+        </div>
+      </div>
+
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!--  ROOMS  -->
+<section id="rooms" class="section">
+  <div class="container">
+    <div class="section-head text-center">
+      <p class="eyebrow">Browse by space</p>
+      <h2>Explore the Rooms</h2>
+      <div class="rule"><i class="bi bi-flower2"></i></div>
+    </div>
+
+    <div class="row g-4">
+      <!-- Living Room -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card hh-card h-100">
+          <img src="images/rooms/living-room.jpg" class="card-img-top" alt="Living room">
+          <div class="card-body">
+            <h3 class="card-title">Living Room</h3>
+            <p class="card-text">Floral sofas, layered rugs and brass lamps for a lived-in gathering space.</p>
+            <button class="btn btn-outline-hh" data-bs-toggle="modal" data-bs-target="#detailModal"
+              data-title="Living Room Design"
+              data-img="images/rooms/living-room.jpg"
+              data-desc="A collected living room built around a floral-upholstered sofa, an antique rug and a warm walnut sideboard. Layered lighting keeps it cosy from afternoon to evening."
+              data-price="From $2,400 for the styling set"
+              data-specs="Palette: ivory, sage, dusty rose|Key pieces: sofa, rug, side tables, lamps|Best for: rooms 14-20 sq m"
+              data-info="Tip: mix two patterns of different scale, and repeat one colour from the rug in the cushions.">View details</button>
+          </div>
+        </article>
+      </div>
+      <!-- Bedroom -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card hh-card h-100">
+          <img src="images/rooms/bedroom.jpg" class="card-img-top" alt="Bedroom">
+          <div class="card-body">
+            <h3 class="card-title">Bedroom</h3>
+            <p class="card-text">Layered linen bedding, botanical wallpaper and soft bedside glow.</p>
+            <button class="btn btn-outline-hh" data-bs-toggle="modal" data-bs-target="#detailModal"
+              data-title="Bedroom Design"
+              data-img="images/rooms/bedroom.jpg"
+              data-desc="A restful bedroom with botanical wallpaper, linen curtains and layered bedding in muted lilac and faded blue. Pleated-shade lamps give a gentle evening light."
+              data-price="From $1,850 for the styling set"
+              data-specs="Palette: lilac, faded blue, cream|Key pieces: bed linen, wallpaper, bedside lamps|Best for: rooms 12-18 sq m"
+              data-info="Tip: stripes and small florals together feel relaxed rather than busy.">View details</button>
+          </div>
+        </article>
+      </div>
+      <!-- Kitchen -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card hh-card h-100">
+          <img src="images/rooms/kitchen.jpg" class="card-img-top" alt="Kitchen">
+          <div class="card-body">
+            <h3 class="card-title">Kitchen</h3>
+            <p class="card-text">Painted cabinetry, brass fittings and open shelves of ceramics.</p>
+            <button class="btn btn-outline-hh" data-bs-toggle="modal" data-bs-target="#detailModal"
+              data-title="Kitchen Design"
+              data-img="images/rooms/kitchen.jpg"
+              data-desc="A sage-green painted kitchen with antique brass handles, a butcher-block counter and open shelving for ceramics and cookbooks."
+              data-price="From $3,200 for the styling set"
+              data-specs="Palette: sage, ivory, brass|Key pieces: cabinet colour, hardware, shelving, stools|Best for: rooms 10-16 sq m"
+              data-info="Tip: swap handles and lighting first. It is the fastest way to change a kitchen's character.">View details</button>
+          </div>
+        </article>
+      </div>
+      <!-- Home Office -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card hh-card h-100">
+          <img src="images/rooms/home-office.jpg" class="card-img-top" alt="Home office">
+          <div class="card-body">
+            <h3 class="card-title">Home Office</h3>
+            <p class="card-text">A walnut desk, bookshelves and a reading lamp for focused days.</p>
+            <button class="btn btn-outline-hh" data-bs-toggle="modal" data-bs-target="#detailModal"
+              data-title="Home Office Design"
+              data-img="images/rooms/home-office.jpg"
+              data-desc="A calm study with a walnut writing desk, built-in bookshelves, a terracotta accent wall and a brass task lamp."
+              data-price="From $1,600 for the styling set"
+              data-specs="Palette: terracotta, walnut, cream|Key pieces: desk, shelving, task lamp, rug|Best for: rooms 8-12 sq m"
+              data-info="Tip: put the desk where it gets side light from a window, not glare in front of the screen.">View details</button>
+          </div>
+        </article>
+      </div>
+      <!-- Smart Lighting -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card hh-card h-100">
+          <img src="images/rooms/smart-lighting.jpg" class="card-img-top" alt="Smart lighting">
+          <div class="card-body">
+            <h3 class="card-title">Smart Lighting</h3>
+            <p class="card-text">Warm, dimmable bulbs that sit inside the lamps you already love.</p>
+            <button class="btn btn-outline-hh" data-bs-toggle="modal" data-bs-target="#detailModal"
+              data-title="Smart Lighting"
+              data-img="images/rooms/smart-lighting.jpg"
+              data-desc="Wi-Fi smart bulbs and dimmers that fit traditional brass lamps and pleated shades. Set scenes like Morning, Dinner and Evening from your phone or voice."
+              data-price="From $18 per bulb | Starter kit $79"
+              data-specs="Warm white 2200K-2700K|Dimmable, E27 / E14 fittings|Works with voice assistants"
+              data-info="Warm 2200K-2700K settings suit aged brass and cream shades best.">View details</button>
+          </div>
+        </article>
+      </div>
+      <!-- Smart Security -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <article class="card hh-card h-100">
+          <img src="images/rooms/smart-security.jpg" class="card-img-top" alt="Smart security">
+          <div class="card-body">
+            <h3 class="card-title">Smart Security</h3>
+            <p class="card-text">Discreet cameras and locks that protect without spoiling the look.</p>
+            <button class="btn btn-outline-hh" data-bs-toggle="modal" data-bs-target="#detailModal"
+              data-title="Smart Security"
+              data-img="images/rooms/smart-security.jpg"
+              data-desc="A smart lock, a video doorbell and discreet indoor cameras in matte brass and warm white finishes designed to blend into traditional homes."
+              data-price="Starter bundle $249"
+              data-specs="1080p video, night vision|Keypad + app lock|Phone alerts and activity log"
+              data-info="Place cameras at entrances and keep indoor ones in common areas only.">View details</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FURNITURE (EDITORIAL BOOTSTRAP GRID) ============ -->
+<section id="furniture" class="section section-alt">
+  <div class="container">
+    <div class="section-head text-center">
+      <p class="eyebrow">The collection</p>
+      <h2>Furniture &amp; Decor</h2>
+      <div class="rule"><i class="bi bi-flower2"></i></div>
+      <p class="lead-sm">Click any piece to see it up close.</p>
+    </div>
+
+    <div class="row g-3 g-lg-4">
+      <!-- Large feature -->
+      <div class="col-12 col-lg-6">
+        <div class="tile tile-lg" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#detailModal"
+          data-title="Rosewood Floral Sofa"
+          data-img="images/furniture/floral-sofa.jpg"
+          data-desc="A deep three-seater sofa upholstered in a faded floral linen blend, with a rolled arm and a loose back cushion. Made to be sat in."
+          data-price="$1,490"
+          data-specs="Width 210 cm, depth 95 cm, height 82 cm|Hardwood frame, feather-wrap cushions|Fabric: floral linen blend"
+          data-info="Delivery in 4-6 weeks. Swatches available on request.">
+          <img src="images/furniture/floral-sofa.jpg" alt="Floral sofa">
+          <div class="tile-label"><span>Seating</span>Rosewood Floral Sofa</div>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-6">
+        <div class="row g-3 g-lg-4">
+          <div class="col-6">
+            <div class="tile" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#detailModal"
+              data-title="Curved  Armchair"
+              data-img="images/furniture/armchair.jpg"
+              data-desc="A curved-back armchair in with a sage velvet seat. Compact enough for a bedroom corner, comfortable enough for a long read."
+              data-price="$420"
+              data-specs="Walnut frame, velvet seat|Width 68 cm, height 80 cm|Weight 9 kg"
+              data-info="Also available in dusty rose and faded blue.">
+              <img src="images/furniture/armchair.jpg" alt=" armchair">
+              <div class="tile-label"><span>Seating</span>Curved  Armchair</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="tile" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#detailModal"
+              data-title="Carved Coffee Table"
+              data-img="images/furniture/coffee-table.jpg"
+              data-desc="An oval coffee table with carved legs and a warm walnut finish, a low anchor for books, flowers and trays."
+              data-price="$360"
+              data-specs="Width 110 cm, depth 60 cm, height 42 cm|Solid wood with oil finish|Easy assembly"
+              data-info="Use a coaster for hot cups; reapply wax once a year.">
+              <img src="images/furniture/coffee-table.jpg" alt="Coffee table">
+              <div class="tile-label"><span>Tables</span>Carved Coffee Table</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="tile" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#detailModal"
+              data-title="Antique Brass Table Lamp"
+              data-img="images/furniture/brass-lamp.jpg"
+              data-desc="A classic brass lamp with a pleated cream shade. Pairs perfectly with a smart bulb for dimmable evening light."
+              data-price="$135"
+              data-specs="Height 56 cm|Antique brass finish|E27 bulb (not included)"
+              data-info="Compatible with the Heirloom smart bulb.">
+              <img src="images/furniture/brass-lamp.jpg" alt="Brass lamp">
+              <div class="tile-label"><span>Lighting</span>Antique Brass Lamp</div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="tile" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#detailModal"
+              data-title="Faded Persian-Style Rug"
+              data-img="images/furniture/vintage-rug.jpg"
+              data-desc="A hand-knotted style rug in faded reds, blues and greens, the quickest way to make a room feel as though it has history."
+              data-price="$690"
+              data-specs="Size 200 x 300 cm|Wool blend, low pile|Non-slip underlay recommended"
+              data-info="Vacuum without a beater bar to protect the pile.">
+              <img src="images/furniture/vintage-rug.jpg" alt="Vintage rug">
+              <div class="tile-label"><span>Decor</span>Faded Vintage Rug</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Second row -->
+      <div class="col-6 col-lg-4">
+        <div class="tile tile-sm" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#detailModal"
+          data-title="Walnut Sideboard"
+          data-img="images/furniture/sideboard.jpg"
+          data-desc="A low sideboard with fluted doors and brass pulls. Perfect for dining rooms, hallways or under a gallery wall."
+          data-price="$980"
+          data-specs="Width 160 cm, depth 40 cm, height 75 cm|Walnut veneer, brass hardware|Two shelves inside"
+          data-info="Cable cut-out at the back for lamps and chargers.">
+          <img src="images/furniture/sideboard.jpg" alt="Sideboard">
+          <div class="tile-label"><span>Storage</span>Walnut Sideboard</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-4">
+        <div class="tile tile-sm" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#detailModal"
+          data-title="Layered Linen Bedding Set"
+          data-img="images/furniture/bed-linen.jpg"
+          data-desc="Washed linen duvet cover, pillowcases and a striped coverlet in muted lilac and cream."
+          data-price="$210"
+          data-specs="100% washed linen|Queen / King sizes|Machine washable"
+          data-info="Gets softer with every wash.">
+          <img src="images/furniture/bed-linen.jpg" alt="Linen bedding">
+          <div class="tile-label"><span>Bedroom</span>Linen Bedding Set</div>
+        </div>
+      </div>
+      <div class="col-12 col-lg-4">
+        <div class="tile tile-sm" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#detailModal"
+          data-title="Spindle-Back Dining Chairs (Set of 4)"
+          data-img="images/furniture/dining-chairs.jpg"
+          data-desc="Four traditional spindle-back chairs in solid beech with a dark walnut stain. Mix them with a mismatched head chair for a collected look."
+          data-price="$520 per set of 4"
+          data-specs="Seat height 46 cm|Solid beech, walnut stain|Stackable pairs"
+          data-info="Cushion pads sold separately.">
+          <img src="images/furniture/dining-chairs.jpg" alt="Dining chairs">
+          <div class="tile-label"><span>Dining</span>Spindle-Back Chairs</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SMART HOME ============ -->
+<section id="smart-home" class="section">
+  <div class="container">
+    <div class="section-head text-center">
+      <p class="eyebrow">Technology, softly</p>
+      <h2>Smart Home</h2>
+      <div class="rule"><i class="bi bi-flower2"></i></div>
+      <p class="lead-sm">Clever devices chosen to sit comfortably beside brass, wood and linen.</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-12 col-sm-6 col-lg-3">
+        <article class="card hh-card h-100">
+          <img src="images/smart/smart-bulb.jpg" class="card-img-top" alt="Smart bulb in a brass lamp">
+          <div class="card-body">
+            <h3 class="card-title h5">Warm Glow Smart Bulb</h3>
+            <p class="card-text">$18 &middot; 2200K-2700K dimmable</p>
+            <button class="btn btn-outline-hh btn-sm" data-bs-toggle="modal" data-bs-target="#detailModal"
+              data-title="Warm Glow Smart Bulb"
+              data-img="images/smart/smart-bulb.jpg"
+              data-desc="A dimmable Wi-Fi bulb with an amber, filament-style look. Control it by app or voice and set evening scenes."
+              data-price="$18 each | 4-pack $64"
+              data-specs="9 W, 800 lumens|2200K-2700K warm white|Wi-Fi 2.4 GHz, E27"
+              data-info="Works with Google Home and Alexa.">Details</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <article class="card hh-card h-100">
+          <img src="images/smart/smart-camera.jpg" class="card-img-top" alt="Smart security camera">
+          <div class="card-body">
+            <h3 class="card-title h5">Discreet Indoor Camera</h3>
+            <p class="card-text">$59 &middot; 1080p, night vision</p>
+            <button class="btn btn-outline-hh btn-sm" data-bs-toggle="modal" data-bs-target="#detailModal"
+              data-title="Discreet Indoor Camera"
+              data-img="images/smart/smart-camera.jpg"
+              data-desc="A compact camera in warm white with a small footprint, designed to sit on a shelf without shouting."
+              data-price="$59"
+              data-specs="1080p HD, 130 degree view|Night vision, two-way audio|Motion alerts to your phone"
+              data-info="Privacy shutter available on the app.">Details</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <article class="card hh-card h-100">
+          <img src="images/smart/smart-lock.jpg" class="card-img-top" alt="Smart door lock in brass finish">
+          <div class="card-body">
+            <h3 class="card-title h5">Brass Smart Lock</h3>
+            <p class="card-text">$169 &middot; keypad + app</p>
+            <button class="btn btn-outline-hh btn-sm" data-bs-toggle="modal" data-bs-target="#detailModal"
+              data-title="Brass Smart Lock"
+              data-img="images/smart/smart-lock.jpg"
+              data-desc="A keypad deadbolt in an antique brass finish. Share temporary codes with guests and check lock history from anywhere."
+              data-price="$169"
+              data-specs="Keypad, app and key access|Antique brass finish|4 x AA batteries, about 8 months"
+              data-info="Fits most standard doors. Professional install recommended.">Details</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <article class="card hh-card h-100">
+          <img src="images/smart/smart-speaker.jpg" class="card-img-top" alt="Smart speaker on a wooden shelf">
+          <div class="card-body">
+            <h3 class="card-title h5">Linen-Wrapped Speaker</h3>
+            <p class="card-text">$99 &middot; voice + music</p>
+            <button class="btn btn-outline-hh btn-sm" data-bs-toggle="modal" data-bs-target="#detailModal"
+              data-title="Linen-Wrapped Speaker"
+              data-img="images/smart/smart-speaker.jpg"
+              data-desc="A smart speaker wrapped in oatmeal linen fabric. Rich sound, voice control for your lights and locks."
+              data-price="$99"
+              data-specs="360 degree sound|Wi-Fi and Bluetooth|Built-in microphone with mute switch"
+              data-info="Pair two for stereo sound.">Details</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DESIGN IDEAS: IMAGE GALLERY ============ -->
+<section id="design-ideas" class="section section-alt">
+  <div class="container">
+    <div class="section-head text-center">
+      <p class="eyebrow">Inspiration</p>
+      <h2>Design Ideas Gallery</h2>
+      <div class="rule"><i class="bi bi-flower2"></i></div>
+    </div>
+
+    <div class="d-flex flex-wrap justify-content-center gap-2 mb-4" id="galleryFilters">
+      <button class="btn btn-filter active" data-filter="all">All</button>
+      <button class="btn btn-filter" data-filter="living">Living Rooms</button>
+      <button class="btn btn-filter" data-filter="bedroom">Bedrooms</button>
+      <button class="btn btn-filter" data-filter="kitchen">Kitchens</button>
+      <button class="btn btn-filter" data-filter="furniture">Furniture</button>
+      <button class="btn btn-filter" data-filter="decor">Decorations</button>
+    </div>
+
+    <div class="row g-3" id="galleryGrid">
+      <div class="col-6 col-md-4 gal-item" data-cat="living">
+        <figure class="gal" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#detailModal"
+          data-title="Layered Living Room" data-img="images/gallery/g-living-1.jpg"
+          data-desc="Antique rug, mixed patterns and walnut tables under warm window light."
+          data-price="Design idea (free guide)" data-specs="Style: traditional collected|Palette: ivory, sage, rose" data-info="Start with the rug and build the palette from it.">
+          <img src="images/gallery/g-living-1.jpg" alt="Living room"><figcaption>Living Room</figcaption>
+        </figure>
+      </div>
+      <div class="col-6 col-md-4 gal-item" data-cat="living">
+        <figure class="gal" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#detailModal"
+          data-title="Reading Corner" data-img="images/gallery/g-living-2.jpg"
+          data-desc="An armchair, side table and brass lamp make a corner worth sitting in."
+          data-price="Design idea (free guide)" data-specs="Style: cosy nook|Palette: olive, cream, brass" data-info="Add a small stack of books and a plant for life.">
+          <img src="images/gallery/g-living-2.jpg" alt="Reading corner"><figcaption>Living Room</figcaption>
+        </figure>
+      </div>
+      <div class="col-6 col-md-4 gal-item" data-cat="bedroom">
+        <figure class="gal" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#detailModal"
+          data-title="Botanical Bedroom" data-img="images/gallery/g-bedroom-1.jpg"
+          data-desc="Botanical wallpaper behind a linen-dressed bed."
+          data-price="Design idea (free guide)" data-specs="Style: soft traditional|Palette: lilac, sage, cream" data-info="Keep the bedding calm when the wallpaper is bold.">
+          <img src="images/gallery/g-bedroom-1.jpg" alt="Bedroom"><figcaption>Bedroom</figcaption>
+        </figure>
+      </div>
+      <div class="col-6 col-md-4 gal-item" data-cat="bedroom">
+        <figure class="gal" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#detailModal"
+          data-title="Striped &amp; Floral Bedroom" data-img="images/gallery/g-bedroom-2.jpg"
+          data-desc="Striped upholstery meets small florals and pleated lamps."
+          data-price="Design idea (free guide)" data-specs="Style: relaxed pattern mixing|Palette: faded blue, rose" data-info="Repeat one colour across three patterns.">
+          <img src="images/gallery/g-bedroom-2.jpg" alt="Bedroom"><figcaption>Bedroom</figcaption>
+        </figure>
+      </div>
+      <div class="col-6 col-md-4 gal-item" data-cat="kitchen">
+        <figure class="gal" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#detailModal"
+          data-title="Sage Kitchen" data-img="images/gallery/g-kitchen-1.jpg"
+          data-desc="Painted cabinets, brass hardware and open shelves."
+          data-price="Design idea (free guide)" data-specs="Style: country-traditional|Palette: sage, ivory, brass" data-info="Satin paint wipes clean and ages well.">
+          <img src="images/gallery/g-kitchen-1.jpg" alt="Kitchen"><figcaption>Kitchen</figcaption>
+        </figure>
+      </div>
+      <div class="col-6 col-md-4 gal-item" data-cat="kitchen">
+        <figure class="gal" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#detailModal"
+          data-title="Kitchen Dining Nook" data-img="images/gallery/g-kitchen-2.jpg"
+          data-desc="A small table, mismatched chairs and a gingham cushion."
+          data-price="Design idea (free guide)" data-specs="Style: cottage|Palette: cream, terracotta" data-info="Mismatched chairs look intentional when they share a colour.">
+          <img src="images/gallery/g-kitchen-2.jpg" alt="Kitchen nook"><figcaption>Kitchen</figcaption>
+        </figure>
+      </div>
+      <div class="col-6 col-md-4 gal-item" data-cat="furniture">
+        <figure class="gal" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#detailModal"
+          data-title="Vintage Furniture Grouping" data-img="images/gallery/g-furniture-1.jpg"
+          data-desc="Carved side table, curved chair and framed artwork grouped together."
+          data-price="Design idea (free guide)" data-specs="Style: vintage|Palette: walnut, olive" data-info="Group in odd numbers and vary the heights.">
+          <img src="images/gallery/g-furniture-1.jpg" alt="Furniture"><figcaption>Furniture</figcaption>
+        </figure>
+      </div>
+      <div class="col-6 col-md-4 gal-item" data-cat="decor">
+        <figure class="gal" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#detailModal"
+          data-title="Styled Shelf" data-img="images/gallery/g-decor-1.jpg"
+          data-desc="Ceramic vases, books and framed art on a walnut shelf."
+          data-price="Design idea (free guide)" data-specs="Style: curated shelf|Palette: cream, blue, brass" data-info="Mix tall, short and horizontal objects.">
+          <img src="images/gallery/g-decor-1.jpg" alt="Decor shelf"><figcaption>Decorations</figcaption>
+        </figure>
+      </div>
+      <div class="col-6 col-md-4 gal-item" data-cat="decor">
+        <figure class="gal" role="button" tabindex="0" data-bs-toggle="modal" data-bs-target="#detailModal"
+          data-title="Gallery Wall" data-img="images/gallery/g-decor-2.jpg"
+          data-desc="Mismatched frames and botanical prints over a sideboard."
+          data-price="Design idea (free guide)" data-specs="Style: gallery wall|Palette: warm neutrals" data-info="Lay frames on the floor first to plan the layout.">
+          <img src="images/gallery/g-decor-2.jpg" alt="Gallery wall"><figcaption>Decorations</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--  ABOUT  -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <img src="images/gallery/about.jpg" class="img-fluid about-img" alt="Heirloom and Hearth studio">
+      </div>
+      <div class="col-lg-6">
+        <p class="eyebrow">About us</p>
+        <h2>An independent design studio</h2>
+        <div class="rule text-start"><i class="bi bi-flower2"></i></div>
+        <p>Heirloom &amp; Hearth is a small interior design studio that believes the best homes are collected, not matched. We mix traditional architecture, vintage furniture and beautiful textiles, then add smart technology that works quietly in the background.</p>
+        <p>Browse our rooms, find a piece you love, and explore practical smart home products that suit a warm, lived-in home.</p>
+        <a href="#contact" class="btn btn-hh">Get in touch</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!--  MODAL -->
+<div class="modal fade" id="detailModal" tabindex="-1" aria-labelledby="detailTitle" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content hh-modal">
+      <div class="modal-header">
+        <h3 class="modal-title" id="detailTitle">Title</h3>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <img id="detailImg" src="" class="img-fluid rounded-1" alt="">
+          </div>
+          <div class="col-md-6">
+            <p id="detailDesc"></p>
+            <p class="price" id="detailPrice"></p>
+            <h4 class="h6 text-uppercase spec-h">Specifications</h4>
+            <ul id="detailSpecs" class="spec-list"></ul>
+            <div class="info-box" id="detailInfo"></div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-hh" data-bs-dismiss="modal">Close</button>
+        <a href="#contact" class="btn btn-hh" data-bs-dismiss="modal">Enquire</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--  FOOTER  -->
+<footer id="contact" class="hh-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <h4 class="brand-f">Heirloom <span>&amp;</span> Hearth</h4>
+        <p>Collected interiors, vintage-inspired furniture and thoughtful smart home products.</p>
+        <div class="social">
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+          <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#rooms">Rooms</a></li>
+          <li><a href="#furniture">Furniture</a></li>
+          <li><a href="#smart-home">Smart Home</a></li>
+          <li><a href="#design-ideas">Design Ideas</a></li>
+          <li><a href="#about">About Us</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h5>Contact</h5>
+        <ul class="list-unstyled">
+          <li><i class="bi bi-geo-alt"></i> 12 Studio Lane, Karachi, Pakistan</li>
+          <li><i class="bi bi-telephone"></i> +92 300 0000000</li>
+          <li><i class="bi bi-envelope"></i> hello@heirloomhearth.example</li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <h5>Studio Hours</h5>
+        <ul class="list-unstyled">
+          <li>Mon - Fri: 10am - 6pm</li>
+          <li>Sat: 11am - 4pm</li>
+          <li>Sun: Closed</li>
+        </ul>
+      </div>
+    </div>
+    <hr>
+    <p class="copy text-center mb-0">&copy; <span id="year">2026</span> Heirloom &amp; Hearth. All rights reserved. Student project.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
